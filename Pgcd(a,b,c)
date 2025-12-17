@@ -1,0 +1,13 @@
+import math
+
+def pgcd_de_trois(a, b, c):
+    # On utilise la fonction math.gcd pour deux nombres, puis on l'applique au troisième
+    return math.gcd(math.gcd(a, b), c)
+
+# Exemple d'utilisation
+x = int(input("Entrez le premier nombre : "))
+y = int(input("Entrez le deuxième nombre : "))
+z = int(input("Entrez le troisième nombre : "))
+
+resultat = pgcd_de_trois(x, y, z)
+print(f"Le PGCD de {x}, {y} et {z} est {resultat}")
